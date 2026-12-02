@@ -1,0 +1,7 @@
+/build/
+/lab5
+/lab5.exe
+*.o
+__pycache__/
+.~lock.*#
+/test_composite
